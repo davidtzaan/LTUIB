@@ -1,0 +1,86 @@
+{
+  "title": "國際智慧商務探寶航線",
+  "org": "嶺東科大・國際智慧商務系",
+  "adminPin": "2026",
+  "hintCost": 10,
+  "wrongPenalty": 0.2,
+  "minRewardRatio": 0.2,
+  "final": {
+    "word": "COMMERCE",
+    "bonus": 300,
+    "where": "國際智慧商務系系辦（找關主）",
+    "hint": "Smart ______ 的第二個字。"
+  },
+  "ports": [
+    {
+      "id": "tc", "city": "台中", "country": "臺灣", "x": 812, "y": 258, "letter": "C", "coins": 100,
+      "type": "code", "title": "起航登記", "where": "系辦公室門口公告欄",
+      "story": "出海前要先完成公司登記。系辦公告欄上貼著一張「出口商登記證」，上面印有登記代碼。",
+      "q": "輸入登記證上的代碼",
+      "answer": ["LTU-ISC", "LTUISC"],
+      "hint": "格式是 3 個英文字母、一條橫線、再 3 個英文字母。"
+    },
+    {
+      "id": "sg", "city": "新加坡", "country": "Singapore", "x": 722, "y": 362, "letter": "O", "coins": 100,
+      "type": "choice", "title": "貿易條件", "where": "商管大樓一樓大廳",
+      "story": "新加坡買主下單，合約寫的是 FOB 台中港。對方問：貨在哪個時間點開始由他承擔風險？",
+      "q": "依 Incoterms 2020，FOB 條件下風險何時由賣方移轉給買方？",
+      "options": ["賣方把貨交給國內卡車時", "貨物裝上買方指定的船舶時", "貨物抵達新加坡港時", "買方付清貨款時"],
+      "answer": 1,
+      "hint": "FOB 的全名是 Free On Board。"
+    },
+    {
+      "id": "se", "city": "首爾", "country": "Korea", "x": 788, "y": 158, "letter": "M", "coins": 100,
+      "type": "choice", "title": "國際研討會", "where": "國際會議廳入口",
+      "story": "首爾的學者來台參加系上主辦的智慧商務國際研討會，這場研討會辦了很多年。",
+      "q": "國企系主辦的「智慧商務與永續全球化」國際研討會，2026 年是第幾屆？",
+      "options": ["第 8 屆", "第 12 屆", "第 18 屆", "第 25 屆"],
+      "answer": 2,
+      "hint": "已經連續辦了將近二十年。"
+    },
+    {
+      "id": "hcm", "city": "胡志明市", "country": "Viet Nam", "x": 700, "y": 292, "letter": "M", "coins": 120,
+      "type": "number", "title": "匯率試算", "where": "圖書館一樓服務台旁",
+      "story": "你在跨境平台賣出一組文具，售價 USD 25。今天匯率 1 USD = 32.5 TWD，平台抽成 10%。",
+      "q": "扣掉平台抽成後，你實收多少新台幣？（四捨五入到整數）",
+      "answer": 731.25, "tolerance": 0.5,
+      "hint": "先換成台幣，再乘以 0.9。"
+    },
+    {
+      "id": "tk", "city": "東京", "country": "Japan", "x": 884, "y": 196, "letter": "E", "coins": 120,
+      "type": "match", "title": "商業模式配對", "where": "跨境電商實作教室",
+      "story": "東京的合作夥伴想確認你們懂各種電商模式。把每個縮寫配到正確的說明。",
+      "pairs": [["B2B", "企業賣給企業"], ["B2C", "企業賣給消費者"], ["C2C", "消費者賣給消費者"], ["O2O", "線上導流到線下消費"]],
+      "hint": "第一個字母是賣方，最後一個字母是買方。"
+    },
+    {
+      "id": "la", "city": "洛杉磯", "country": "USA", "x": 150, "y": 205, "letter": "R", "coins": 150,
+      "type": "order", "title": "出口流程", "where": "系學會辦公室",
+      "story": "第一筆美國訂單來了。依照正確順序完成出口流程，貨才出得了港。",
+      "steps": ["報價", "簽訂買賣契約", "備貨與包裝", "出口報關", "裝船", "押匯收款"],
+      "hint": "要先談好價格和契約，貨裝船後才能拿提單去押匯。"
+    },
+    {
+      "id": "rt", "city": "鹿特丹", "country": "Netherlands", "x": 488, "y": 142, "letter": "C", "coins": 100,
+      "type": "choice", "title": "永續合規", "where": "校園回收站旁布告欄",
+      "story": "歐洲買主要求供應商提出 ESG 報告，才願意續約。",
+      "q": "ESG 的 G 指的是什麼？",
+      "options": ["綠色能源 Green", "成長 Growth", "公司治理 Governance", "全球化 Globalization"],
+      "answer": 2,
+      "hint": "E 是環境、S 是社會，G 跟董事會和內控有關。"
+    },
+    {
+      "id": "jk", "city": "雅加達", "country": "Indonesia", "x": 800, "y": 404, "letter": "E", "coins": 150,
+      "type": "photo", "title": "海外行銷打卡", "where": "系館招牌前",
+      "story": "要打進印尼市場，得先有吸睛的社群素材。全隊在系館招牌前拍一張合照，擺出你們的品牌姿勢。",
+      "q": "上傳全隊合照（手機可直接開相機拍）",
+      "hint": "全員入鏡，招牌上的系名要拍得到。"
+    }
+  ],
+  "shop": [
+    { "id": "sticker", "name": "系上限定貼紙", "note": "每隊 1 份", "cost": 150 },
+    { "id": "drink", "name": "飲料兌換券", "note": "每人 1 杯，依隊伍人數發放", "cost": 400 },
+    { "id": "skip", "name": "免答卡", "note": "可請關主直接放行 1 個港口", "cost": 250 },
+    { "id": "pin", "name": "探寶徽章", "note": "完成寶箱的隊伍才能兌換", "cost": 600, "needFinal": true }
+  ]
+}

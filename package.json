@@ -1,0 +1,26 @@
+{
+  "name": "ltu-quest",
+  "version": "1.0.0",
+  "description": "嶺東科大國際智慧商務系 校園探寶遊戲（網頁＋MCP App）",
+  "main": "server.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.js",
+    "dev": "node build.mjs && node server.js",
+    "test": "node test/e2e.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.10"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.2.1"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
